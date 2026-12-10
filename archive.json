@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-08T08:52:12.748564+00:00",
+  "timestamp": "2026-12-10T11:51:38.700575+00:00",
   "repo": "tlswg/tls-composite-mldsa",
   "labels": [
     {
@@ -73,6 +73,22 @@
           "updatedAt": "2026-11-24T18:52:23Z"
         }
       ]
+    },
+    {
+      "number": 2,
+      "id": "I_kwDOVVlSes8AAAABmupS4A",
+      "title": "Substantial technical security concerns for -00 (WGLC comments)",
+      "url": "https://github.com/tlswg/tls-composite-mldsa/issues/2",
+      "state": "OPEN",
+      "author": "muhammad-usama-sardar",
+      "authorAssociation": "NONE",
+      "assignees": [],
+      "labels": [],
+      "body": "Raised on list ([mail1](https://mailarchive.ietf.org/arch/msg/tls/BKu1DkpA8Bu63lX4yTY2kBqictM/) and [mail2](https://mailarchive.ietf.org/arch/msg/tls/pDw1G4ChYPqdJd5QY47X_u4MN7E/)) but didn't get satisfactory answer: \n\n- [ ] Codepoints have been assigned. Please state a precise and concise justification for publishing this document. \n- [ ] The introduction and security considerations generally contain a **bunch of assertions without any authentic references**. And where the authentic references exist, they do not seem to add up to the claims being made. For instance, an outdated BSI document from 2021 [*] is used to support the claim that governments and cybersecurity agencies \"advocate\" for composite schemes. Searching in that document I find 7x\"composite\". One of those is for composite physical systems, and the rest is in references. **Which exact section, page number, and paragraph of BSI2021 reference [0] is \"advocating\" for composite schemes? Is there no more recent document of BSI to cite? If the answer is no, I guess that indicates they are no longer \"advocating\" for it (even if they were in 2021).**\nThis is illustrative example and not an exhaustive list. \n- [ ] I have read Section 9.2 of RFC 10073 pointed on list and that does not help me a lot. When a stronger security (SUF-CMA and other properties [1]) option is already available, then why do the **security regression** (EUF-CMA)? \n- [ ] I believe the burden of proof is on the authors to justify the security regression (EUF-CMA), and not me to justify why stronger security (SUF-CMA and **other well-established security properties [1]**) is good. **If you see an attack on ML-DSA, please describe it. If you believe that composite ML-DSA achieves the properties presented in [1], please provide me an authentic reference so that I can read it and support publication.**\n\nPS: Please note that point number 3 is about SUF-CMA vs. EUF-CMA, while point number 4 is on other properties.\n\n[0] https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Brochure/quantum-safe-cryptography.pdf\n[1] https://ieeexplore.ieee.org/document/9519420\n[*] Minor comment: BTW the draft states 2021 as its year, where the date on top of the BSI reference states 18.05.2022, so the draft should state 2022 as the year and not 2021. ",
+      "createdAt": "2026-12-09T11:19:10Z",
+      "updatedAt": "2026-12-09T17:50:18Z",
+      "closedAt": null,
+      "comments": []
     }
   ],
   "pulls": []
